@@ -1,0 +1,2 @@
+# Tidak ada dependency eksternal.
+# Program hanya menggunakan Python standard library.
