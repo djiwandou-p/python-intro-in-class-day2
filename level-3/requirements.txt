@@ -1,2 +1,1 @@
-# Tidak ada dependency eksternal.
-# Program hanya menggunakan Python standard library.
+pytest==8.3.4
