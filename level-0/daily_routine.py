@@ -1,7 +1,7 @@
-activities = ["Bangun tidur", "Olahraga", "Belajar Python", "Makan siang"]
+activities = ["Bangun tidur", "Sholat Subuh", "Olahraga", "Belajar Python", "Makan siang", "Sholat Dzuhur"]
 
 print("Rutinitas harian:")
-for number, activity in enumerate(activities, 1):
-    print(f"{number}. {activity}")
+for nomer, activity in enumerate(activities, 1):
+    print(f"{nomer}. {activity}")
 
 print(f"Total aktivitas: {len(activities)}")
